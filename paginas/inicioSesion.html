@@ -1,0 +1,103 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <title>Inicia Sesion</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar navbar-expand-lg custom-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="../index.php">
+                    <img src="../img/logopng.png" alt="Logo" style="height: 90px;">
+                    <span class="brand-text ms-2">Misky Thanis</span>
+                </a>
+
+                <div id="iconos-header" class="d-flex align-items-center gap-4 order-1 order-lg-3">
+                    <a href="inicioSesion.html" class="text-white fs-4"><i class="bi bi-person fs-5"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-search fs-5"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-cart fs-5"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="d-flex justify-content-center align-items-start pt-6 pt-5">
+        <div class="login-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3>Bienvenido</h3>
+                <a href="crearCuenta.html" class="text-decoration-none">Crear cuenta</a>
+            </div>
+
+            <form method="post" action="../archivos/login.php">
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo electrónico</label>
+                    <input name="correo" type="email" class="form-control" id="email" placeholder="tuemail@ejemplo.com" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="password" class="form-label">Contraseña</label>
+                    <input name="contra" type="password" class="form-control" id="password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-login w-100">INICIAR SESIÓN</button>
+            </form>
+
+            <div class="text-center mt-4 extra-links fs-13">
+                <a href="../index.html">Volver a la tienda</a> | 
+                <a href="#">¿Olvidaste tu contraseña?</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Columna 1: Logo + descripción -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Misky Market</h5>
+                    <p class="small">
+                    Ofrecemos los mejores productos con la garantía de calidad y el compromiso de siempre.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3 text-center">
+                    <h6 class="fw-bold">Síguenos</h6>
+                    <div class="d-flex justify-content-center gap-3 fs-4">
+                        <a href="https://facebook.com" target="_blank" class="text-light">
+                        <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="text-light">
+                        <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" class="text-light">
+                        <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 3: Libro de Reclamaciones -->
+                <div class="col-md-4 mb-3 text-md-end text-center">
+                    <h6 class="fw-bold">Atención al cliente</h6>
+                    <p class="small">¿Tienes algún inconveniente?</p>
+                    <a href="#" class="btn btn-outline-light rounded-pill px-4 py-2">
+                    📖 Libro de Reclamaciones
+                    </a>
+                </div>
+            </div>
+
+            <hr class="border-light">
+
+            <!-- Parte inferior -->
+            <div class="text-center small">
+                &copy; 2025 MiskyThanis - Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
